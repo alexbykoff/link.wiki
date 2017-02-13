@@ -8,4 +8,4 @@ todo:
 - integrate CodeCov thru Travis-CI
 - add end-user /lib folder with compiled code and extend readme
 - self-closing tags?
-- add an ability to _freeze_ value via cloning to prevent direct value change
+- add an ability to _freeze_ value via cloning to prevent direct value change (arguable)
