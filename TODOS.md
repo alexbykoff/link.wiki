@@ -5,7 +5,7 @@ todo:
 - change `subscribe()` logic. Add ability to name subscriptions and delete them by one.
 - simplify `link()` method  
 - add unit tests
-- integrate CodeCov thru Travis-CI
+- integrate CodeCov thru Travis-CI https://github.com/codecov/example-node
 - add end-user /lib folder with compiled code and extend readme
 - self-closing tags?
 - add an ability to _freeze_ value via cloning to prevent direct value change (arguable)
