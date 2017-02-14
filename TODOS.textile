@@ -5,10 +5,11 @@ todo:
 - **DONE** simplify `link()` method
 - **DONE** add end-user /dist folder with compiled code and extend readme  
 - **DONE** integrate CodeCov thru Travis-CI https://github.com/codecov/example-node
+- **REJECTED** self-closing tags?
 
 ***
 
 - add unit tests
 - change `subscribe()` logic. Add ability to name subscriptions and delete them by one.
-- self-closing tags?
-- add an ability to _freeze_ value via cloning to prevent direct value change (arguable)
+- remove `trackable` attribute. Track by Id. Rename method to `binds()`
+- add an ability to _freeze_ value via cloning to prevent direct value change
